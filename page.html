@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"> <!-- Đặt bộ ký tự là UTF-8 để hỗ trợ tất cả các ký tự tiếng Việt -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Thiết lập viewport cho thiết bị di động -->
+    <title>PAGES - Hình ảnh</title> <!-- Tiêu đề của trang web sẽ hiển thị trên thanh tab của trình duyệt -->
+
+    <style>
+        body {
+            font-family: Arial, sans-serif; /* Sử dụng font Arial cho toàn bộ trang */
+            background: #f2f2f2; /* Màu nền của trang là màu xám nhạt */
+            padding: 30px; /* Thêm khoảng cách trong của body */
+            text-align: center; /* Căn giữa nội dung trang */
+        }
+
+        h1 {
+            margin-bottom: 25px; /* Thêm khoảng cách dưới tiêu đề h1 */
+        }
+
+        .gallery {
+            display: flex; /* Sử dụng Flexbox để căn chỉnh các phần tử trong gallery */
+            justify-content: space-between; /* Các phần tử trong gallery sẽ được căn đều */
+            gap: 20px; /* Khoảng cách giữa các phần tử trong gallery */
+            flex-wrap: wrap; /* Khi màn hình nhỏ, các phần tử sẽ xuống dòng */
+        }
+
+        .item {
+            width: 23%; /* Mỗi phần tử trong gallery có chiều rộng 23% */
+            background: white; /* Màu nền của mỗi phần tử là trắng */
+            padding: 10px; /* Thêm khoảng cách trong của mỗi phần tử */
+            border-radius: 10px; /* Bo tròn các góc của phần tử */
+            box-shadow: 0 0 10px #aaa; /* Thêm bóng mờ cho phần tử */
+        }
+
+        .item img {
+            width: 100%; /* Hình ảnh trong mỗi phần tử sẽ có chiều rộng 100% của phần tử cha */
+            border-radius: 10px; /* Bo tròn các góc của hình ảnh */
+        }
+
+        .note {
+            margin-top: 8px; /* Thêm khoảng cách trên cho phần ghi chú */
+            font-size: 15px; /* Kích thước chữ của phần ghi chú là 15px */
+            font-weight: bold; /* Chữ ghi chú in đậm */
+        }
+
+        a.back {
+            margin-top: 25px; /* Thêm khoảng cách trên cho liên kết quay lại */
+            display: inline-block; /* Đảm bảo nút quay lại có thể được hiển thị như một khối */
+            padding: 10px 15px; /* Thêm khoảng cách bên trong cho nút */
+            background: orange; /* Màu nền của nút là cam */
+            color: white; /* Màu chữ của nút là trắng */
+            text-decoration: none; /* Loại bỏ gạch dưới của liên kết */
+            border-radius: 8px; /* Bo tròn các góc của nút */
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Trang PAGES – 4 Hình Ảnh Kèm Ghi Chú</h1> <!-- Tiêu đề trang -->
+	<div class="gallery"> <!-- Phần tử chứa toàn bộ các hình ảnh trong gallery -->
+        <div class="item"> <!-- Mỗi phần tử chứa một hình ảnh -->
+            <img src="h1.jpg" alt=""> <!-- Hình ảnh đầu tiên -->
+            <div class="note"> doán xem </div> <!-- Ghi chú cho hình ảnh -->
+        </div>
+
+        <div class="item"> <!-- Mỗi phần tử chứa một hình ảnh -->
+            <img src="h2.jpg" alt=""> <!-- Hình ảnh thứ hai -->
+            <div class="note">Hình 2 – trình là gì?</div> <!-- Ghi chú cho hình ảnh -->
+        </div>
+
+        <div class="item"> <!-- Mỗi phần tử chứa một hình ảnh -->
+            <img src="h3.jpg" alt=""> <!-- Hình ảnh thứ ba -->
+            <div class="note">Hình 3 – bao nhieu lâu bán dc 1 tỉ gói mè ?</div> <!-- Ghi chú cho hình ảnh -->
+        </div>
+
+        <div class="item"> <!-- Mỗi phần tử chứa một hình ảnh -->
+            <img src="h4.jpg" alt=""> <!-- Hình ảnh thứ tư -->
+            <div class="note">Hình 4 – LapBot</div> <!-- Ghi chú cho hình ảnh -->
+        </div>
+
+    </div>
+
+    <a class="back" href="index.html">← Quay lại trang chính</a> <!-- Nút quay lại trang chính -->
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+/* Thiết lập chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Font hiện đại hơn */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADER STYLING */
+.header {
+    background-color: #212F3D; /* MÀU CHÍNH: Xanh Navy Đậm */
+    color: #EAECEE; /* Màu chữ trắng/kem */
+    padding: 18px 0; /* Tăng padding nhẹ */
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6em;
+    font-weight: 700; /* Bolder font weight */
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #EAECEE;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #FF5722; /* MÀU NHẤN: Cam sáng */
+}
+
+.apply-btn {
+    background-color: #FF5722; /* MÀU NHẤN: Cam sáng */
+    padding: 10px 18px;
+    border-radius: 50px; /* Bo tròn hoàn toàn */
+    font-weight: bold;
+    color: #ffffff !important;
+    box-shadow: 0 4px 8px rgba(255, 87, 34, 0.4);
+}
+
+.apply-btn:hover {
+    background-color: #E64A19;
+}
